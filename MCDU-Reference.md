@@ -1,11 +1,25 @@
 ## New page template
-```
+```lua
+-------------------------------------------------------------------------------
+-- A32NX Freeware Project
+-- Copyright (C) 2020
+-------------------------------------------------------------------------------
+-- LICENSE: GNU General Public License v3.0
+--
+--    This program is free software: you can redistribute it and/or modify
+--    it under the terms of the GNU General Public License as published by
+--    the Free Software Foundation, either version 3 of the License, or
+--    (at your option) any later version.
+--
+--    Please check the LICENSE file in the root of the repository for further
+--    details or check <https://www.gnu.org/licenses/>
+-------------------------------------------------------------------------------
+
 local THIS_PAGE = MCDU_Page:new({id=502})
 
 function THIS_PAGE:render(mcdu_data)
     self:set_title(mcdu_data, "MY TITLE")
 
-    
     self:set_line(mcdu_data, MCDU_LEFT, 4, "PAGE NOT YET IMPLEMENTED", MCDU_LARGE, ECAM_MAGENTA)
 end
 
@@ -128,7 +142,7 @@ Convert a lat/lon in floating point format to the string format used by MCDU. It
 
 
 ## Common helper functions - Pages & Messages
-See `MCDU/format.lua`.
+See `MCDU/common_MCDU.lua`.
 
 ```lua
 function mcdu_open_page(mcdu_data, id)
