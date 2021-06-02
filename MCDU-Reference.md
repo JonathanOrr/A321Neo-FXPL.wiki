@@ -3,4 +3,4 @@
 ```lua 
 function MCDU_Page:new (o)
 ```
-Constructor
+::Constructor
