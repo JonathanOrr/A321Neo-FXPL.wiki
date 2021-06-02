@@ -1,3 +1,17 @@
+## New page template
+```
+local THIS_PAGE = MCDU_Page:new({id=502})
+
+function THIS_PAGE:render(mcdu_data)
+    self:set_title(mcdu_data, "MY TITLE")
+
+    
+    self:set_line(mcdu_data, MCDU_LEFT, 4, "PAGE NOT YET IMPLEMENTED", MCDU_LARGE, ECAM_MAGENTA)
+end
+
+mcdu_pages[THIS_PAGE.id] = THIS_PAGE
+```
+
 ## Base class for pages
 
 ```lua 
@@ -111,3 +125,22 @@ Change the string `text` with a special representation that allows the letters t
 function mcdu_lat_lon_to_str(lat, lon)
 ```
 Convert a lat/lon in floating point format to the string format used by MCDU. It returns a string.
+
+
+## Common helper functions - Pages & Messages
+See `MCDU/format.lua`.
+
+```lua
+function mcdu_open_page(mcdu_data, id)
+```
+Open the page with number `id`.
+
+```lua
+function mcdu_force_update(mcdu_data)
+```
+Force a page update (usually not needed to do it manually).
+
+```lua
+function mcdu_send_message(mcdu_data, message)
+```
+Send a new message to the scratchpad.
