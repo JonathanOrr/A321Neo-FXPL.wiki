@@ -67,6 +67,18 @@ Set a title composed of a mix of small/large or different colors. It replaces an
 Parameters:
  * `array_text_color`: it is a table in the format `{{txt="TEST", col=ECAM_GREEN, size=MCDU_SMALL}, ...}`
 
+```lua
+function MCDU_Page:set_lr_arrows(mcdu_data, value)
+```
+It shows the left-right arrows on the top-right of the MCDU
+ * `value`: A boolean value: do you want the l/r arrows or not?
+
+```lua
+function MCDU_Page:set_updn_arrows_bottom(mcdu_data, value)
+```
+It shows the up-down arrows on the bottom-right of the MCDU
+ * `value`: A boolean value: do you want the u/d arrows or not?
+**NOTE**: This is subject to change very soon to allow separate up and down
 
 ```lua
 function MCDU_Page:exec_render(mcdu_data)
@@ -74,3 +86,28 @@ function MCDU_Page:press_button(mcdu_data, val)
 ```
 These are for internal use only. You should not override these methods usually.
 
+## Common helper functions - Inputs
+See `MCDU/inputs.lua`.
+
+```lua
+function mcdu_get_entry_simple(mcdu_data, expected_formats, preserve_entry)
+```
+...
+
+```lua
+function mcdu_get_entry(mcdu_data, format_a, format_b, dont_reset_entry)
+```
+...
+
+## Common helper functions - Data Format
+See `MCDU/format.lua`.
+
+```lua
+function mcdu_format_force_to_small(text)
+```
+Change the string `text` with a special representation that allows the letters to be printed in MCDU_SMALL even if declared as MCDU_LARGE. This is useful when you have mixed large/small text or in some pages where small text is printed on MCDU_LARGE lines. It returns a string.
+
+```lua
+function mcdu_lat_lon_to_str(lat, lon)
+```
+Convert a lat/lon in floating point format to the string format used by MCDU. It returns a string.
