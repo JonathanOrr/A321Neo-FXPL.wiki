@@ -1,1 +1,1 @@
-Welcome to the A321Neo-FXPL wiki!
+This wiki is for DEVELOPERS only. You won't find user manuals here.
