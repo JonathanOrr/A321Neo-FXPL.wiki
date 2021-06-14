@@ -70,7 +70,7 @@ Destroy a temporary flight plan. It has no effect on the active one.
 Move the temporary f/pln to the active one. The active one is destroyed, as well as the temporary one after the moving.
 
 ```lua 
-[bool] function FMGS_does_temp_fpln_exists()
+[bool] function FMGS_does_temp_fpln_exist()
 ```
 Return `true` if a temporary f/pln exists, `false` otherwise.
 
