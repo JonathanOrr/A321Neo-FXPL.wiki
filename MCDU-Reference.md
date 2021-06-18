@@ -74,6 +74,17 @@ Parameters:
  * `size`: it can be MCDU_SMALL or `MCDU_LARGE`. **Note**: you can print both large and text, it changes the line where to print. Printing in small, it prints just over the corresponding large line. In order to print a small text inside the big row, you have to use the function `mcdu_format_force_to_small`.
  * `color`: any usual color of `global_constants.lua`. If not provided, default is ECAM_WHITE.
 
+
+```lua
+function MCDU_Page:new_multi_line(mcdu_data, align, idx, size)
+```
+Start (or reset) a new multi-line environment (see `MCDU_Page:set_line` for parameters).
+
+```lua
+function MCDU_Page:add_multi_line(mcdu_data, align, idx, text, size, color)
+```
+Add a new component to the multi-line environment (see `MCDU_Page:set_line` for parameters).
+
 ```lua
 function MCDU_Page:set_title(mcdu_data, text, color)
 ```
