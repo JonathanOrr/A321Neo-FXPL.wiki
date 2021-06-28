@@ -1,1 +1,4 @@
-This wiki is for DEVELOPERS only. You won't find user manuals here.
+This wiki is for DEVELOPMENT only.
+==================================
+You won't find user manuals here.
+
