@@ -22,4 +22,4 @@ GPS_sys[i] = {
     gs = [float]
 }
 ```
-Where i == 1 or i == 2.
+Where i == 1 or i == 2. If `status ~= GPS_STATUS_NAV`, values `lat`, `lon`, `alt`, `true_track`, and `gs` must be considered invalid and must not be used.
