@@ -19,7 +19,8 @@ GPS_sys[i] = {
     lon = [float],
     alt = [float],  -- In feet
     true_track = [float],
-    gs = [float]
+    gs = [float],
+    private = {} -- Do not touch
 }
 ```
 Where i == 1 or i == 2. If `status ~= GPS_STATUS_NAV`, values `lat`, `lon`, `alt`, `true_track`, and `gs` must be considered invalid and must not be used.
