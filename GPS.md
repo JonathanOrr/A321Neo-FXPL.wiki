@@ -1,5 +1,6 @@
 Possible GPS statuses
 ---------------------
+Defined in `global_constants.lua`:
 ```lua
 GPS_STATUS_OFF  = 0
 GPS_STATUS_FAULT= 1
