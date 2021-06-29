@@ -4,6 +4,7 @@ This wiki is for DEVELOPMENT only.
 
 * Systems
   * [Electrical](https://github.com/JonathanOrr/A321Neo-FXPL/wiki/Electrical-System)
+  * [GPS](https://github.com/JonathanOrr/A321Neo-FXPL/wiki/GPS)
   * [List of control diagrams](https://github.com/JonathanOrr/A321Neo-FXPL/tree/master/doc/development/control-diagrams)
 * MCDU/FMGS
   * [MCDU Reference](https://github.com/JonathanOrr/A321Neo-FXPL/wiki/MCDU-Reference)
