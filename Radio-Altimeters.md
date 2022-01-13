@@ -23,3 +23,4 @@ RA_sys.all_RA_user()
 ```
 
 No arguments are required, as shown in the image below, the system automatically determines the output based on the sensors' validity.
+![RA 1+2 users output](https://cdn.discordapp.com/attachments/923766373350522950/931192760176902204/RA_Validation.png)
