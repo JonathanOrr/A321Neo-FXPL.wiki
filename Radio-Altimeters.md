@@ -1,4 +1,5 @@
-There are two radio altimeters on the A321XLR. Most systems on the aircraft use data from individual sensors. Some complex systems use a more sophisticated output from both RA sensors.
+## Description
+There are two radio altimeters on the A321XLR. Most systems on the aircraft use data from individual sensors. Some complex systems use a more sophisticated method of output from both RA sensors.
 
 The power source of RA sensors:
 | RA Sensors | Power Source |
@@ -6,6 +7,7 @@ The power source of RA sensors:
 | RA 1       | AC 1         |
 | RA 2       | AC 2         |
 
+## Usage
 In order to acquire RA output for single RA systems, one must use the following function:
 
 ```lua
