@@ -5,6 +5,11 @@
 Return the current FMGS phase. Check `FMGS_PHASE_*` constants in `global_constants.lua` for details.
 
 ```lua
+[bool] function FMGC_get_single_status(i)
+```
+Return the status of the wanted FMGS. True if functional, False if not.
+
+```lua
 [enum] function FMGS_get_status()
 ```
 Return the current FMGS status. Check `FMGS_MODE_*` constants in `global_constants.lua` for details.
